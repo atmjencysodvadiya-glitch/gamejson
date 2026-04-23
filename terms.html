@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Terms and Conditions | time-travel.today">
+  <title>Terms and Conditions | time-travel.today</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary-bg: #007BA7;
+      --card-bg: rgba(0, 0, 0, 0.4);
+      --text-color: #ffffff;
+      --accent-color: #ffca28;
+      --glass-border: rgba(255, 255, 255, 0.2);
+    }
+
+    body {
+      background-color: var(--primary-bg);
+      font-family: 'Outfit', sans-serif;
+      color: var(--text-color);
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 40px 20px;
+      overflow-x: hidden;
+    }
+
+    /* Background accent */
+    body::before {
+      content: '';
+      position: absolute;
+      bottom: -10%;
+      right: -10%;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+      z-index: -1;
+    }
+
+    .container {
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--glass-border);
+      border-radius: 20px;
+      padding: 50px;
+      max-width: 850px;
+      width: 100%;
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+      animation: fadeIn 0.8s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .header-group {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    h1 {
+      font-size: 36px;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -1px;
+    }
+
+    h2 {
+      font-size: 22px;
+      font-weight: 600;
+      margin-top: 40px;
+      margin-bottom: 15px;
+      color: var(--accent-color);
+      border-bottom: 1px solid var(--glass-border);
+      padding-bottom: 10px;
+    }
+
+    h3 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-top: 25px;
+      margin-bottom: 10px;
+      opacity: 0.9;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.7;
+      margin-bottom: 20px;
+      opacity: 0.85;
+    }
+
+    ul {
+      margin-bottom: 20px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      line-height: 1.6;
+      opacity: 0.85;
+    }
+
+    strong {
+      color: #fff;
+      font-weight: 600;
+    }
+
+    a {
+      color: var(--accent-color);
+      text-decoration: none;
+      transition: opacity 0.3s;
+    }
+
+    a:hover {
+      opacity: 0.7;
+      text-decoration: underline;
+    }
+
+    .btn-home {
+      display: inline-block;
+      padding: 10px 25px;
+      background: #ffffff;
+      color: var(--primary-bg);
+      font-weight: 600;
+      font-size: 14px;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn-home:hover {
+      background: var(--accent-color);
+      color: #000;
+      transform: translateY(-2px) scale(1.03);
+    }
+
+    .last-updated {
+      font-size: 14px;
+      opacity: 0.6;
+      margin-bottom: 30px;
+      font-style: italic;
+    }
+
+    .section-divider {
+      height: 1px;
+      background: var(--glass-border);
+      margin: 40px 0;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 30px 20px;
+      }
+
+      h1 {
+        font-size: 28px;
+      }
+
+      .header-group {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="header-group">
+      <h1>Terms & Conditions</h1>
+      <a href="./index.html" class="btn-home">Back to Home</a>
+    </div>
+
+    <p class="last-updated">Last Updated: March 22, 2025</p>
+
+    <p>Please read these Terms and Conditions carefully before using our Service. By accessing
+      <strong>time-travel.today</strong>, you agree to be bound by these rules, which ensure a fair and safe experience
+      for
+      everyone in our gaming community.
+    </p>
+
+    <h2>1. Interpretation and Definitions</h2>
+
+    <h3>Interpretation</h3>
+    <p>Words with the first letter capitalized have specific meanings defined below. These definitions apply whether
+      they appear in singular or plural form.</p>
+
+    <h3>Key Definitions</h3>
+    <ul>
+      <li><strong>Company:</strong> (referred to as "the Company", "We", "Us", or "Our") refers to time-travel.today.
+      </li>
+      <li><strong>Service:</strong> Refers to the time-travel.today website and its related offerings.</li>
+      <li><strong>Terms and Conditions:</strong> These terms that govern your access and use of the Service.</li>
+      <li><strong>Website:</strong> Refers to time-travel.today.in.</li>
+      <li><strong>You:</strong> The individual or legal entity accessing or using the Service.</li>
+    </ul>
+
+    <h2>2. Acknowledgment</h2>
+    <p>These Terms constitute a legal agreement between You and time-travel.today regarding the use of the Service. By
+      accessing
+      or using the Service, You agree to be bound by these Terms. If You disagree with any part of the Terms, You may
+      not access the Service.</p>
+    <p>You represent that You are at least 18 years old. If You are under 18, You may not use the Service. Your use of
+      the Service is also governed by our <a href="privacy.html">Privacy Policy</a>.</p>
+
+    <h2>3. Links to Other Websites</h2>
+    <p>Our Service may contain links to third-party websites. We do not control or endorse the content or practices of
+      these websites. We recommend reviewing the Terms and Privacy Policies of any third-party websites You visit.</p>
+
+    <h2>4. Termination</h2>
+    <p>We reserve the right to suspend or terminate Your access to the Service at our sole discretion, without notice or
+      liability, if You violate these Terms. Upon termination, Your right to use the Service will immediately cease.</p>
+
+    <h2>5. Limitation of Liability</h2>
+    <p>To the maximum extent permitted by law, time-travel.today and its affiliates shall not be liable for any
+      indirect,
+      incidental, or consequential damages resulting from Your use of the Service. In no event shall our total liability
+      exceed the amount You paid for the Service, or $100 USD if no purchase was made.</p>
+
+    <h2>6. "AS IS" and "AS AVAILABLE" Disclaimer</h2>
+    <p>The Service is provided on an "AS IS" and "AS AVAILABLE" basis. We make no warranties, express or implied,
+      regarding the Service's performance, reliability, or availability.</p>
+
+    <h2>7. Governing Law</h2>
+    <p>These Terms are governed by the laws of Delhi, India, without regard to its conflict of law principles.</p>
+
+    <h2>8. United States Legal Compliance</h2>
+    <p>You affirm that You are not located in a country subject to U.S. government embargoes or sanctions, and are not
+      listed on any U.S. government prohibited parties lists.</p>
+
+    <h2>9. Severability and Waiver</h2>
+    <h3>Severability</h3>
+    <p>If any provision of these Terms is found unenforceable or invalid, the remaining provisions will remain in full
+      force and effect.</p>
+    <h3>Waiver</h3>
+    <p>Failure by Us to enforce any provision of these Terms will not constitute a waiver of that provision.</p>
+
+    <h2>10. Changes to These Terms</h2>
+    <p>We reserve the right to update or modify these Terms at any time. Your continued use of the Service after the
+      revised Terms become effective signifies Your acceptance of the changes.</p>
+
+    <h2>11. Contact Us</h2>
+    <p>If You have any questions or concerns about these Terms and Conditions, please contact us:</p>
+    <ul>
+      <li><strong>Email:</strong> <a href="mailto:ads@komalpankhfashion.in">ads@komalpankhfashion.in</a>
+      </li>
+    </ul>
+
+    <p style="text-align: center; margin-top: 50px; opacity: 0.5; font-size: 12px;">&copy; time-travel.today | Play
+      fair,
+      have fun.</p>
+  </div>
+
+</body>
+
+</html>

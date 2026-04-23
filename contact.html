@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact time-travel.today">
+  <title>Contact Us | time-travel.today</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary-bg: #007BA7;
+      --card-bg: rgba(0, 0, 0, 0.4);
+      --text-color: #ffffff;
+      --accent-color: #ffca28;
+      --glass-border: rgba(255, 255, 255, 0.2);
+    }
+
+    body {
+      background-color: var(--primary-bg);
+      font-family: 'Outfit', sans-serif;
+      color: var(--text-color);
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+      overflow-x: hidden;
+    }
+
+    /* Background accent */
+    body::before {
+      content: '';
+      position: absolute;
+      top: -10%;
+      right: -10%;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+      z-index: -1;
+    }
+
+    .container {
+      background: var(--card-bg);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid var(--glass-border);
+      border-radius: 20px;
+      padding: 40px;
+      max-width: 500px;
+      width: 100%;
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+      text-align: center;
+      animation: fadeIn 0.8s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      letter-spacing: -0.5px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 25px;
+      opacity: 0.9;
+    }
+
+    .email-link {
+      color: var(--accent-color);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 18px;
+      display: inline-block;
+      transition: all 0.3s ease;
+      position: relative;
+    }
+
+    .email-link::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: -2px;
+      left: 0;
+      background-color: var(--accent-color);
+      transition: width 0.3s ease;
+    }
+
+    .email-link:hover::after {
+      width: 100%;
+    }
+
+    .email-link:hover {
+      transform: scale(1.05);
+    }
+
+    .btn-home {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 30px;
+      background: #ffffff;
+      color: var(--primary-bg);
+      font-weight: 600;
+      font-size: 14px;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn-home:hover {
+      background: var(--accent-color);
+      color: #000;
+      transform: translateY(-3px) scale(1.05);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .footer-text {
+      margin-top: 40px;
+      font-size: 12px;
+      opacity: 0.6;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 30px 20px;
+      }
+
+      h1 {
+        font-size: 28px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p>Got a question or want to share your thoughts? We’d love to hear from you!</p>
+
+    <a href="mailto:ads@komalpankhfashion.in" class="email-link">ads@komalpankhfashion.in</a>
+
+    <p>Your feedback helps make time-travel.today even better. Thanks for being part of our community!</p>
+
+    <a href="./index.html" class="btn-home">Back to Home</a>
+
+    <div class="footer-text">
+      &copy; time-travel.today
+    </div>
+  </div>
+
+</body>
+
+</html>
